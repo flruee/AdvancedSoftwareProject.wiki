@@ -3,7 +3,7 @@
 
 ## DB Models
 *listing_location*  
-stores id, latitude, longitude 
+stores id, latitude, longitude   
 example
 ```
 {
@@ -15,7 +15,7 @@ example
 ```
   
 *listing_detail*
-stores additional information relevant to the consumer
+stores additional information relevant to the consumer  
 example
 ```
  {
@@ -72,7 +72,7 @@ example
 ```
   
 *host*
-stores host data
+stores host data  
 example
 ```
 {
@@ -91,7 +91,8 @@ example
 ```
 
 *review*  
-Data for a specific review, e.g.
+Data for a specific review  
+example
 ```
 {
     "listing_id": 2539, // Foreign Key listing   
@@ -183,7 +184,7 @@ Example request:
 ```  
 
 **listing_reviews**
-Connects to db with same name.
+Connects to db with same name.  
 ```http://localhost:8888/listing_reviews```  
 ```http://localhost:8888/listing_reviews?review_scores_cleanliness.ge=5```  
 ```http://localhost:8888/listing_reviews/2539```  
@@ -205,7 +206,7 @@ Connects to db with same name.
 **host**
 Connects to db with same name.  
 ```http://localhost:8888/host```  
-```http://localhost:8888/host?host_is_superhost='t'```  
+```http://localhost:8888/host?host_is_superhost.eq='t'```  
 ```http://localhost:8888/host/2787```  
 ```
 [
@@ -227,7 +228,7 @@ Connects to db with same name.
 
 **/reviews**  
 returns all reviews for listing with _ID_. Accepts search params.  
-Example request: 
+Example request:  
 ```http://localhost:8888/reviews``` NOTE: Too much data don't use this  
 ```http://localhost:8888/reviews?listing_id.eq=2595```  
 ```http://localhost:8888/listing/17857```  
@@ -246,7 +247,7 @@ Example request:
   
 **/search_address**
 returns latitude and longitude for a given location   
-Example request:
+Example request:  
 ```http://localhost:8888/search_address?location=300%20Jay%20St,%20Brooklyn,%20NY%2011201,%20United%20States```  
 ```
 {
