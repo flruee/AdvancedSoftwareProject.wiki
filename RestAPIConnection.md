@@ -44,5 +44,8 @@ custom_dict = {'id': 10}
 listing_data = [None] #list content is mutable -> it can act as a pointer
 app = App.get_running_app() #RestApiConnection was initialised in the main file, access it with this function
 app.api.getDetailListing(listing_data,custom_dict) # data will be written in listing_data[0]
+#DONT DO THE FOLLOWING LINE
+#listing_data = app.api.getDetailListing(listing_data,custom_dict)
+
 #use listing_data[0]
 ```
