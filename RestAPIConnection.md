@@ -1,12 +1,12 @@
 # RestAPIConnection
-
-## methods 
 ```python
-def __init__(self,filters=None,base_url="http://localhost:8888")
+RestAPIConnection(filters=None,base_url="http://localhost:8888")
 ```
-Well its an init
-> filters: Dictionary with filters as defined in the DB page. These filters will always be applied. e.g. {'latitude.eq': 10}. 
-> base_url: url where the rest api resides.
+Arguments:  
+* `filters`: Dictionary with filters as defined in the DB page. These filters will always be applied. e.g. {'latitude.eq': 10}. 
+* `base_url`: url where the rest api resides.
+## methods 
+
 
 
 ```python
@@ -39,13 +39,15 @@ Arguments
 This example shows how to get detail data for listing 10 in kivy.
 ```python
 from kivy.app import App
-...
-custom_dict = {'id': 10}
-listing_data = [None] #list content is mutable -> it can act as a pointer
-app = App.get_running_app() #RestApiConnection was initialised in the main file, access it with this function
-app.api.getDetailListing(listing_data,custom_dict) # data will be written in listing_data[0]
-#DONT DO THE FOLLOWING LINE
-#listing_data = app.api.getDetailListing(listing_data,custom_dict)
 
-#use listing_data[0]
+...
+def kivyFoo():
+    custom_dict = {'id': 10}
+    listing_data = [None] #list content is mutable -> it can act as a pointer
+    app = App.get_running_app() #RestApiConnection was initialised in the main file, access it with this function
+    app.api.getDetailListing(listing_data,custom_dict) # data will be written in listing_data[0]
+    #DONT DO THE FOLLOWING LINE
+    #listing_data = app.api.getDetailListing(listing_data,custom_dict)
+
+    #use listing_data[0]
 ```
