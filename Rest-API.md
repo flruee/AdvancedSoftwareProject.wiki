@@ -2,21 +2,28 @@
 
 
 ## DB Models
-*listing_location*  
-stores id, latitude, longitude   
-example
+*listing_location*   
+stores information relevant to location and filtering.  
+example  
 ```
 {
+
     "id": 2539,
     "latitude": "40.647490000000005",
-    "longitude": "-73.97237"
-  
+    "longitude": "-73.97237",
+    "price": 149,
+    "borough":"Brooklyn",             //The big neighborhood e.g. Bronx, Brooklyn
+    "village": "Kensington",          //small neighborhood e.g. Harlem
+    "total_listings_count": 6,        //total listings from the same host
+    "is_superhost: false,             //if host is a superhost
+    "guests_included":	1,            //maximum number of guests for listing
+    "review_score": 98.0              //review score
 }
 ```
   
-*listing_detail*
-stores additional information relevant to the consumer  
-example
+*listing_detail*  
+stores additional information relevant to the consumer.  
+example  
 ```
  {
     "id": 2539,
@@ -39,8 +46,8 @@ example
  }
 ```
   
-*listing_other*
-stores other information  
+*listing_other*  
+stores other information.  
 example  
 ```
 {
@@ -55,7 +62,7 @@ example
 }
 ```
   
-*listing_reviews*
+*listing_reviews*  
 stores review ratings  
 example  
 ```
@@ -71,7 +78,7 @@ example
 }
 ```
   
-*host*
+*host*  
 stores host data  
 example
 ```
@@ -103,7 +110,17 @@ example
     "comments": "Great host "  
 }
 ```
+*village_category*  
+stores village and activities/age range tuples.  
+used to get valid villages based on user preferences, which then will be reused in listing_location
+example
+```
+{
+    "village": "Astoria",
+    "category": "Food"
+}
 
+```  
 ## Queries
 ### Adding Search Params
 To add a search param to a request use ```COLUMNNAME.OPERATOR=VALUE```, where `COLUMNNAME` is a columnname as defined in the db models section. `OPERATOR` can take the following values: eq for =, ge for >=, le for <=. `VALUE` is the value you want to send, note that if the value is a string you must enclose it in '' e.g. `'a string'`  
@@ -113,8 +130,6 @@ To add search params to a GET request use `URL?COLUMNNAME.OPERATOR=VALUE`, e.g. 
 all GET requests can be expanded with `/ID` to get data for a specific id, naturally this query doesn't accept search parameters.   e.g. ```http://localhost:8888/listing_location/2539```  
   
   
-**/**  
-overview page. outdated  
 
 **/listing_location**  
 returns all location data. Accepts search params.  
@@ -124,17 +139,25 @@ Example requests:
 ```http://localhost:8888/listing_location/2539```  
 ```
 [
-  {
-    "id": 2539,
-    "latitude": "40.647490000000005",
-    "longitude": "-73.97237"
-  }
+
+    {
+        "id": 2539,
+        "latitude": "40.647490000000005",
+        "longitude": "-73.97237",
+        "price": 149,
+        "borough":"Brooklyn
+        "village": "Kensington",          
+        "total_listings_count": 6,
+        "is_superhost: false,
+        "guests_included": 1,
+        "review_score": 98.0        
+    }
 ]
 ```  
 
 **/listing_detail**  
-Connects to db with same name. 
-Example reequests:  
+Connects to db with same name.  
+Example requests:  
 ```http://localhost:8888/listing_detail``` NOTE: Try not to use this, since it delivers over 100MB of data  
 ```http://localhost:8888/listing_detail?&price.le=100&guests_included.ge=2```   
 ```http://localhost:8888/listing_detail/2539```   
@@ -162,7 +185,7 @@ Example reequests:
 ]
 ```  
 
-**listing_other**  
+**/listing_other**  
 Connects to db with same name.   
 Example request:  
 ```http://localhost:8888/listing_other```  
@@ -183,8 +206,8 @@ Example request:
 ]
 ```  
 
-**listing_reviews**
-Connects to db with same name.  
+**/listing_reviews**  
+Connects to db with same name.   
 ```http://localhost:8888/listing_reviews```  
 ```http://localhost:8888/listing_reviews?review_scores_cleanliness.ge=5```  
 ```http://localhost:8888/listing_reviews/2539```  
@@ -203,7 +226,7 @@ Connects to db with same name.
 ]
 ```  
 
-**host**
+**/host**
 Connects to db with same name.  
 ```http://localhost:8888/host```  
 ```http://localhost:8888/host?host_is_superhost.eq='t'```  
@@ -245,6 +268,18 @@ Example request:
 ]
 ```  
   
+**/village_category**  
+Connects to db with same name.  
+example requests:  
+```http://localhost:8888/village_category?category.eq=Food```  
+```
+[
+    {
+        "village": "Astoria",
+        "category": "Food"
+    }
+]
+```  
 **/search_address**
 returns latitude and longitude for a given location   
 Example request:  
