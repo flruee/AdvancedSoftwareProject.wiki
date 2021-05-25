@@ -117,7 +117,8 @@ example
 ```
 {
     "village": "Astoria",
-    "category": "Food"
+    "age": "18-30"
+    "interest": "Food"
 }
 
 ```  
@@ -273,12 +274,13 @@ Example request:
 **/village_category**  
 Connects to db with same name.  
 example requests:  
-```http://localhost:8888/village_category?category.eq=Food```  
+```http://localhost:8888/village_category?interest.eq=Food```  
 ```
 [
     {
         "village": "Astoria",
-        "category": "Food"
+        "age":"18-30"
+        "interest": "Food"
     }
 ]
 ```  
