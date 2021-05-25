@@ -251,10 +251,12 @@ Connects to db with same name.
 
 **/reviews**  
 returns all reviews for listing with _ID_. Accepts search params.  
+NOTE: ```http://localhost:8888/reviews?id.eq=2595``` Here id is mapped to listing_id in the rest_api. This was made so that the restAPIConnection can work with it. If you want a specific review with a specific id use ```http://localhost:8888/reviews/ID``` instead.  
+
 Example request:  
 ```http://localhost:8888/reviews``` NOTE: Too much data don't use this  
 ```http://localhost:8888/reviews?listing_id.eq=2595```  
-```http://localhost:8888/listing/17857```  
+```http://localhost:8888/reviews/17857```  
 ```
 [
   {
