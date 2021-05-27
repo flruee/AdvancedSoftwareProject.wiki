@@ -9,3 +9,7 @@ We decided to design an application which would filter out "unfair" listings by 
 We then continued our research and discovered that the filters on airbnb are focusing on the listing rather than the person booking. Therefore, we implemented a homescreen where the user can input data such as: interests & age and in return would get listings returned closer to his or her desires. These options fit in great with the above mentioned fair filter. Finally, we added the price, rating, location (borough) & amount of guests filters. 
 We completed the application by displaying the results on the map where the user can add them to a wishlist. 
 Finally, the wishlist is displayed in a last screen where tags are being attached to the listing with the best price/best rating. There the user can simply click on the webbutton which leads him to the airbnb site, where he can book his stay in Newyork. 
+
+So in short:
+FairBnB is an AirBnB extension which focuses on returning results catered to the user by applying filters describing the guest rather than the listing. Additionally, if the guest feels inclined to support local residents by not staying at what is essentially a hotel service he can choose to apply the fair filter.
+ 
