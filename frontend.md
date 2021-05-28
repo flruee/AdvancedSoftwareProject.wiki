@@ -17,13 +17,12 @@ Kivy is a multi-platform GUI opensource library designed for python. It is desig
 * Filtering
 * Map
 * Compare
-
-***
-
 ***
 ### Form
 
 #### Filtering
+
+***
 
 
 ### Map
@@ -46,6 +45,9 @@ Image source definition since default was missing plus functionalities when clic
 when user clicks on marker it turns blue and popup is opened where the details of the listings are displayed.
 `reset_marker()`
 Once user clicks off the popup the marker returns to it's original state (red marker)
+
+
+***
 
 
 ### CompareScreen/Wishlist
