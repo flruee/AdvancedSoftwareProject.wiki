@@ -27,20 +27,20 @@ Kivy is a multi-platform GUI opensource library designed for python. It is desig
 
 
 ### Map
-####_airbnbmapview.py_
+#### _airbnbmapview.py_
 Inherits from the kivy_garden.mapview Mapview module. It initiates the mapview on the mapscreen of the app. It contains the function `get_airbnb_in_fov`, which as the name states fetches the listings defined by the latitude and longitude in view. The field of view is defined by the corners of the screen. The coordinates are used as arguments for the filter applied to the get call of our RESTapi. Finally, clustermarkers & single markers get applied to the mapview. A special, different marker gets applied to the listing which is being clicked on by the user.
 
-####_airbnbmapview.kv_
+#### _airbnbmapview.kv_
 Markup for customising the mapview to our desires. We changed the default to comply with our needs.
 
-####_clustered_marker_layer.py_
+#### _clustered_marker_layer.py_
 flo
 
-####_customCluster.py_
+#### _customCluster.py_
 We defined our own image source for clusters since the default image was missing.
 
 
-####_airbnbMarker.py_
+#### _airbnbMarker.py_
 Image source definition since default was missing plus functionalities when clicked on. 
 `on_release()`
 when user clicks on marker it turns blue and popup is opened where the details of the listings are displayed.
@@ -67,5 +67,5 @@ The widgets we define are:
 * best_price_chip: The listing with the best price receives this badge (except if the listing has a price of 0$/night)
 * best_rating_chip: The listing with the best rating score receives this badge (requires a minimum of 10 ratings)
 
-####_remove_wishlish_superboxes()_
+#### _remove_wishlish_superboxes()_
 is called when hitting the bookmarkbutton. Removes the listing from the wishlist and comparescreen.
