@@ -63,4 +63,7 @@ This is the branch for pre-production code. From this branch every member of the
 As soon as the feature was completed on the featurebranch, we pulled the remote Development into the local Development branch. Next we merged the development branch into the featurebranch and resolved any merge conflicts that would arise. Finally, after successful local testing it got merged into the local development branch, the feature branch got deleted and the development branch got pushed to the remote development branch. 
 
 
+## Project Organisation
+We used Trello, Whatsapp and Zoom calls to organise & discuss the tasks. 
+
 
