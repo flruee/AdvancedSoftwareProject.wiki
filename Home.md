@@ -1,1 +1,1 @@
-Welcome to the AdvancedSoftwareProject wiki!
+Welcome to the FairBnB wiki!
