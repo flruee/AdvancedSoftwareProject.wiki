@@ -1,1 +1,7 @@
+# Home
 Welcome to the FairBnB wiki!
+
+The wiki is organised as follows:  
+* [General Information](https://github.com/flruee/AdvancedSoftwareProject/wiki/General%20Information): holds information on dockerization, CI, etc.
+* [Rest API](https://github.com/flruee/AdvancedSoftwareProject/wiki/Rest%20API): documents the rest api.
+* [RestAPIConnection](https://github.com/flruee/AdvancedSoftwareProject/wiki/RestAPIConnection): documents the class used for communication between the FairBNB application and the rest api.
