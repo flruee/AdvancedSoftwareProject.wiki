@@ -5,7 +5,6 @@ The rationale to use node.js was its ease of implementation and its highly avail
 The python module `django-rest-framework` was also considered, we however decided against it because of the simple fact that it isn't used much compared to express and therefore documentation and stackoverflow help was inferior compared to express.
 ## Table of Contents
 [DB Models](https://github.com/flruee/AdvancedSoftwareProject/wiki/Rest-API#DB%20Models)  
-[Operators](https://github.com/flruee/AdvancedSoftwareProject/wiki/Rest-API#Operators)  
 [Queries](https://github.com/flruee/AdvancedSoftwareProject/wiki/Rest-API#Queries)  
 [Setup](https://github.com/flruee/AdvancedSoftwareProject/wiki/Rest-API#Setup)
 
