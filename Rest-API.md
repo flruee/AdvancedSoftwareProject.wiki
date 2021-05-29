@@ -139,7 +139,8 @@ The following `OPERATOR`'s are available:
 * `eq` for `==`, e.g. `/listing_location?borough.eq=Bronx` -> returns all listings in the Bronx.  
 * `ge` for `>=`, e.g. `/listing_location?latitude.le=70.047` -> returns all listings with latitude <=70.047  
 * `le` for `<=`, e.g. `/listing_location?longitude.ge=40.567` -> returns all listings with longitude >= 40.567  
-* `in[]` for the sql `IN` operator,e.g. `/listing_location?village[]=Harlem&village[]=Astoria` -> returns all listings either in Harlem or Astoria  
+* `in[]` for the sql `IN` operator,e.g. `/listing_location?village[]=Harlem&village[]=Astoria` -> returns all listings either in Harlem or Astoria.  
+Note: `[]` is encoded `%5B%5D` in an html request.  
   
 `VALUE` is the value you want to send, note that if the value is a string you must enclose it in '' e.g. `'a string'`  
 
