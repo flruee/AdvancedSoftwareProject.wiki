@@ -1,0 +1,1 @@
+# Continuous Integration of FairBnB
