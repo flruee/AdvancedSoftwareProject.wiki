@@ -1,4 +1,8 @@
 # RestAPIConnection
+
+This class was implemented as an easy way to call the REST API and to store all the query parameters in one place. It was implemented in python to allow the frontend code to easily import and use it, but is not dependent on it.  
+  
+
 ```python
 RestAPIConnection(filters=None,base_url="http://localhost:8888")
 ```
