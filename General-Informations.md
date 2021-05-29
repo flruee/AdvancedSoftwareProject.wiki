@@ -59,7 +59,26 @@ We split up git into two main branches
 This is where our production code is running. A stable version of the current features. Once a new stable version was developed we made a pull request from the Development branch. A stable version is by our definition a succesful build on Travis CI.
 
 ### Development Branch
-This is the branch for pre-production code. From this branch every member of the team created their own local branches for individual features. They were merged into the Development branch. Again, once a stable version was implemented it was merged into the Main branch.
+This is the branch for pre-production code. From this branch every member of the team created their own local branches for individual features.
+We followed a git workflow to ensure merge conflicts were resolved locally while ensuring the new feature would not break the rest of the codebase.
+It was as following:
+Before starting work:
+* pull into local development branch
+* git checkout -b <name of feature> (create a new branch, if you have not worked on it before)
+Work:
+* write code for feature
+After finishing work:
+* git add . / git commit -m <message>
+* git checkout Development
+* git pull (Project member might have pushed code in the meantime)
+* git checkout <name of feature>
+* git merge Development (resolve any merge conflicts)
+* test the new codebase locally
+* git checkout Development
+* git merge <name of feature> (will work automatically since merge conflicts were resolved before)
+* push and delete feature branch
+
+ As soon as the feature was completed on the featurebranch, we pulled the remote Development into the local Development branch. Next we merged the development branch into the featurebranch and resolved any merge conflicts that would arise. Finally, after succesful local testing it got merged into the local development branch, the feature branch got deleted and the development branch got pushed to the remote development branch. 
 
 ## Project Architecture of FairBnB
 
