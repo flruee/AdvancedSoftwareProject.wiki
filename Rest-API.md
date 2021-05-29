@@ -87,17 +87,17 @@ stores host data
 example
 ```
 {
-    "host_id": 2787,
-    "host_location": "New York, New York, United States",
-    "host_is_superhost": "f",
-    "host_neighbourhood": "Gravesend",
-    "host_listings_count": 6,
-    "host_total_listings_count": 6,
-    "host_identity_verified": "t",
-    "calculated_host_listings_count": 6,
-    "calculated_host_listings_count_entire_homes": 0,
-    "calculated_host_listings_count_private_rooms": 5,
-    "calculated_host_listings_count_shared_rooms": 1
+    "host_id": 2787,                                       // The id of the host
+    "host_location": "New York, New York, United States",  // The location of the host in terms of city
+    "host_is_superhost": "f",                              // if the host is superhost, encoded "f" for false, "t" for true
+    "host_neighbourhood": "Gravesend",                     // the neighbourhood of the host in terms of village
+    "host_listings_count": 6,                              // The total listings a host has
+    "host_total_listings_count": 6,                        // Same as above but scraped differently
+    "host_identity_verified": "t",                         // If the host has verified him/herself, encoded "f" for false, "t" for true
+    "calculated_host_listings_count": 6,                   // Irrelevant atm
+    "calculated_host_listings_count_entire_homes": 0,      // sum of entire homes of the host
+    "calculated_host_listings_count_private_rooms": 5,     // sum of private rooms of the host
+    "calculated_host_listings_count_shared_rooms": 1       // sum of shared rooms of the host
 }
 ```
 
@@ -106,12 +106,12 @@ Data for a specific review
 example
 ```
 {
-    "listing_id": 2539, // Foreign Key listing   
-    "review_id": 55688172,  
-    "date": "2015-12-03T23:00:00.000Z",  
-    "reviewer_id": 25160947,  
-    "reviewer_name": "Peter",  
-    "comments": "Great host "  
+    "listing_id": 2539,                    // The id of the listing   
+    "id": 55688172,                        // The id of the review
+    "date": "2015-12-03T23:00:00.000Z",    // The date of the review
+    "reviewer_id": 25160947,               // The id of the reviewer
+    "reviewer_name": "Peter",              // The name of the reviewer
+    "comments": "Great host "              // The review
 }
 ```
 *village_category*  
@@ -120,9 +120,9 @@ used to get valid villages based on user preferences, which then will be reused 
 example
 ```
 {
-    "village": "Astoria",
-    "age": "18-30"
-    "interest": "Food"
+    "village": "Astoria",          // The village
+    "age": "18-30"                 // The age range of the village
+    "interest": "Food"             // The interest one can satisfy in this village
 }
 
 ```  
@@ -152,23 +152,7 @@ Example requests:
 ```http://localhost:8888/listing_location```  
 ```http://localhost:8888/listing_location?longitude.ge=-70&latitude.le=0```  
 ```http://localhost:8888/listing_location/2539```  
-```
-[
 
-    {
-        "id": 2539,
-        "latitude": "40.647490000000005",
-        "longitude": "-73.97237",
-        "price": 149,
-        "borough":"Brooklyn
-        "village": "Kensington",          
-        "total_listings_count": 6,
-        "is_superhost: false,
-        "guests_included": 1,
-        "review_score": 98.0        
-    }
-]
-```  
 
 **/listing_detail**  
 Connects to db with same name.  
@@ -176,29 +160,7 @@ Example requests:
 ```http://localhost:8888/listing_detail``` NOTE: Try not to use this, since it delivers over 100MB of data  
 ```http://localhost:8888/listing_detail?&price.le=100&guests_included.ge=2```   
 ```http://localhost:8888/listing_detail/2539```   
-```
-[
-  {
-    "id": 2539,
-    "thumbnail_url": null,
-    "medium_url": null,
-    "picture_url": "https://a0.muscache.com/im/pictures/3949d073-a02e-4ebc-aa9c-ac74f00eaa1f.jpg?aki_policy=large",
-    "xl_picture_url": null,
-    "name": "Clean & quiet apt home by the park",
-    "listing_url": "https://www.airbnb.com/rooms/2539",
-    "price": 149,
-    "summary": "Renovated apt home in elevator building.",
-    "space": "Spacious, renovated, and clean apt home, one block to F train, 25 minutes to lower Manhatten",
-    "description": "Renovated apt home in elevator building. Spacious, renovated, and clean apt home, one block to F train, 25 minutes to lower Manhatten Close to Prospect Park and Historic Ditmas Park Very close to F and G trains and Express bus into NY.  The B and Q are closeby also. If this room is unavailable on your desired dates, check out our other rooms, such as:  https://www.airbnb.com/rooms/10267242",
-    "neighborhood_overview": "Close to Prospect Park and Historic Ditmas Park",
-    "transit": "Very close to F and G trains and Express bus into NY.  The B and Q are closeby also.",
-    "access": null,
-    "host_id": 2787,
-    "guests_included": 1,
-    "number_of_reviews": 9
-  }
-]
-```  
+
 
 **/listing_other**  
 Connects to db with same name.   
@@ -206,63 +168,21 @@ Example request:
 ```http://localhost:8888/listing_other```  
 ```http://localhost:8888/listing_other?square_feet.ge=100```  
 ```http://localhost:8888/listing_other/2539```  
-```
-[
-  {
-    "id": 2539,
-    "square_feet": 0,
-    "property_type": "Apartment",
-    "room_type": "Private room",
-    "neighbourhood_cleansed": "Kensington",
-    "neighbourhood_group_cleansed": "Brooklyn",
-    "minimum_nights": 1,
-    "maximum_nights": 730
-  }
-]
-```  
+
 
 **/listing_reviews**  
 Connects to db with same name.   
 ```http://localhost:8888/listing_reviews```  
 ```http://localhost:8888/listing_reviews?review_scores_cleanliness.ge=5```  
 ```http://localhost:8888/listing_reviews/2539```  
-```
-[
-  {
-    "id": 2539,
-    "review_scores_rating": "98.0",
-    "review_scores_accuracy": "10.0",
-    "review_scores_cleanliness": "10.0",
-    "review_scores_checkin": "10.0",
-    "review_scores_communication": "10.0",
-    "review_scores_location": "10.0",
-    "review_scores_value": "10.0"
-  }
-]
-```  
+
 
 **/host**
 Connects to db with same name.  
 ```http://localhost:8888/host```  
 ```http://localhost:8888/host?host_is_superhost.eq='t'```  
 ```http://localhost:8888/host/2787```  
-```
-[
-  {
-    "host_id": 2787,
-    "host_location": "New York, New York, United States",
-    "host_is_superhost": "f",
-    "host_neighbourhood": "Gravesend",
-    "host_listings_count": 6,
-    "host_total_listings_count": 6,
-    "host_identity_verified": "t",
-    "calculated_host_listings_count": 6,
-    "calculated_host_listings_count_entire_homes": 0,
-    "calculated_host_listings_count_private_rooms": 5,
-    "calculated_host_listings_count_shared_rooms": 1
-  }
-]
-```  
+
 
 **/reviews**  
 returns all reviews for listing with _ID_. Accepts search params.  
@@ -272,42 +192,14 @@ Example request:
 ```http://localhost:8888/reviews``` NOTE: Too much data don't use this  
 ```http://localhost:8888/reviews?listing_id.eq=2595```  
 ```http://localhost:8888/reviews/17857```  
-```
-[
-  {
-    "listing_id": 2595,
-    "id": 17857,
-    "date": "2009-11-20T23:00:00.000Z",
-    "reviewer_id": 50679,
-    "reviewer_name": "Jean",
-    "comments": "\"Notre séjour de trois nuits.\r\nNous avons apprécier L'appartement qui est très bien situé. Agréable, propre et bien soigné. C'est idéal pour une famille de 3 ou 4 personnes.\r\nPetits soucis en arrivant il y avait personne pour nous recevoir, et il manquait le savon pour la douche, le liquide vaisselle, nous les avons reçu de surlendemain. Il y a aussi le bruit du Métro de NY, donc une première nuit difficile si on est pas habitué. Jennifer est correcte le remboursement de la caution était très rapide.  A part ces petits détails notre court séjour c'est bien passé. \r\nSi j'ai la possibilité de revenir sur NY pour les vacances, je reprendrai à \"\"The Midtown Castle\"\"\r\nJean\r\nPossession - Ile de La Réunion\r\n\""
-  }
-]
-```  
+ 
   
 **/village_category**  
 Connects to db with same name.  
 example requests:  
 ```http://localhost:8888/village_category?interest.eq=Food```  
-```
-[
-    {
-        "village": "Astoria",
-        "age":"18-30"
-        "interest": "Food"
-    }
-]
-```  
-**/search_address**
-returns latitude and longitude for a given location   
-Example request:  
-```http://localhost:8888/search_address?location=300%20Jay%20St,%20Brooklyn,%20NY%2011201,%20United%20States```  
-```
-{
-  "lat": 40.695511,
-  "lng": -73.987128
-}
-```
+
+
 ## Setup
 Since github does not allow large files I splitted the db dump into multiple files.
 
