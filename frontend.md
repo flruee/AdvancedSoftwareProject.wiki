@@ -19,8 +19,7 @@ Kivy is a multi-platform GUI opensource library designed for python. It is desig
 * Compare
 ***
 ### Form
-
-#### Filtering
+#### _form.py_
 
 ***
 
