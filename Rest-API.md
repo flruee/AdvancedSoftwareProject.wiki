@@ -195,7 +195,7 @@ Example request:
  
   
 **/village_category**  
-Connects to db with same name.  
+Connects to db with same name. Note that village is not a valid query parameter 
 example requests:  
 ```http://localhost:8888/village_category?interest.eq=Food```  
 
