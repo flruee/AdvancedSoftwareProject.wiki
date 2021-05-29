@@ -20,6 +20,29 @@ Kivy is a multi-platform GUI opensource library designed for python. It is desig
 ***
 ### Form
 #### _form.py_
+'set_neighborhood'
+When the neighborhood drop-down menu is selected, it will display the value on it and call the borough filter
+'set_guest'
+When the guest text-field is filled in and the input value is valid, it will call the guest filter
+'set_error_message'
+When the guest input is wrong (not an integer between 1 to 16), it will display error message 
+'set_age'
+When the age drop-down menu is selected, it will display the value on it and call the age filter
+'set_interests'
+When the interests chips are selected, it will change the color of chips and call the interests_filter 
+'set_highrating'
+When the high rating check box is ticked, it will call the rating_filter
+'set_superhost'
+When the super host check box is ticked, it will call the superhost filter
+'set_fairfilter'
+When the fair filter check box is ticked, it will call the fair filter
+'set_price'
+When price is set by either slider of text-field, it will store the value of minimum and maximum price and update them on both slider and text-field
+'switch_to_mapscreen'
+When search button is clicked, it will call the price filter and switch to the map page. 
+
+#### _form.ky_
+All the widgets seen on the search form are initialized. Once an option is modified, it directly sets the filter for the REST-API get request. The search button is simply to switch the screen to the map.
 
 ***
 
