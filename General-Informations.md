@@ -15,7 +15,7 @@ This page contains General informations about the project, e.g. how we did conta
 
 FairBnB is a university project created by Songyi Han, Ben Murphy & Florian Rüegsegger. 
 The aim was to produce an application which processes and visualises a dataset. Furthermore, the task was to apply software engineering processes presented in the lecture. 
-We had a selection of seven datasets of which we chose the airbnb data (New york) from kaggle.  We felt like it was the most interesting and all the members in the team had some sort of connection with it. We searched for more data to increase our possiblities to provide microservices. We stumbled upon many sites, where local residents of NY are complaining about not being able to afford any appartment in their own city due to high prices. One of the reasons they mention is airbnb. People buy up appartments and end up listing them on airbnb since tourists are willing to pay a higher rent. This is where our first idea and ultimately the name of the project originates.
+We had a selection of seven datasets of which we chose the airbnb data (New york) from kaggle.  We felt like it was the most interesting and all the members in the team had some sort of connection with it. We searched for more data to increase our possibilities to provide microservices. We stumbled upon many sites, where local residents of NY are complaining about not being able to afford any apartment in their own city due to high prices. One of the reasons they mention is airbnb. Investors acquire homes and end up listing them on airbnb since tourists are willing to pay a higher rent. This is where our first idea and ultimately the name of the project originates.
 We decided to design an application which would filter out "unfair" listings by setting a limit for a host. If the user decides to toggle the "fair filter" a host on airbnb with more than three listings on airbnb would no longer appear in the search results. 
 We then continued our research and discovered that the filters on airbnb are focusing on the listing rather than the person booking. Therefore, we implemented a homescreen where the user can input data such as: interests & age and in return would get listings returned closer to his or her desires. These options fit in great with the above mentioned fair filter. Finally, we added the price, rating, location (borough) & amount of guests filters. 
 We completed the application by displaying the results on the map where the user can add them to a wishlist. 
@@ -25,7 +25,7 @@ So in short:
 FairBnB is an AirBnB extension which focuses on returning results catered to the user by applying filters describing the guest rather than the listing. Additionally, if the guest feels inclined to support local residents by not staying at what is essentially a hotel service he can choose to apply the fair filter.
  
 
-## Containerisaiton
+## Containerisation
 
 ### REST API
 The REST API contains two Dockerfiles, one in "rest_api/" for the api and one in "rest_api/db" for the database. To ensure the two containers work with each other we also wrote a docker-compose file.  
@@ -37,7 +37,7 @@ For linux the command to run the container is `sudo docker run -it --expose PORT
 ## Continuous Integration
 
 The tool we used to ensure our continuous integration pipeline was Travis CI. Furthermore, we used sonarcloud to display our code quality.
-We chose Travis CI because it was quick and easy to integrate with our git repository on github.com. It allowed for immediate feedback after building by signaling on github wheter or not the build was successful or not. 
+We chose Travis CI because it was quick and easy to integrate with our git repository on github.com. It allowed for immediate feedback after building by signalling on github whether or not the build was successful or not. 
 When a new commit was made it automatically triggered a new build. 
 
 ### The build process on Travis CI
@@ -56,7 +56,7 @@ We split up git into two main branches
 * Development
 
 ### Main Branch
-This is where our production code is running. A stable version of the current features. Once a new stable version was developed we made a pull request from the Development branch. A stable version is by our definition a succesful build on Travis CI.
+This is where our production code is running. A stable version of the current features. Once a new stable version was developed we made a pull request from the Development branch. A stable version is by our definition a successful build on Travis CI.
 
 ### Development Branch
 This is the branch for pre-production code. From this branch every member of the team created their own local branches for individual features.
@@ -78,7 +78,7 @@ After finishing work:
 * git merge <name of feature> (will work automatically since merge conflicts were resolved before)
 * push and delete feature branch
 
- As soon as the feature was completed on the featurebranch, we pulled the remote Development into the local Development branch. Next we merged the development branch into the featurebranch and resolved any merge conflicts that would arise. Finally, after succesful local testing it got merged into the local development branch, the feature branch got deleted and the development branch got pushed to the remote development branch. 
+ As soon as the feature was completed on the featurebranch, we pulled the remote Development into the local Development branch. Next we merged the development branch into the featurebranch and resolved any merge conflicts that would arise. Finally, after successful local testing it got merged into the local development branch, the feature branch got deleted and the development branch got pushed to the remote development branch. 
 
 ## Project Architecture of FairBnB
 
