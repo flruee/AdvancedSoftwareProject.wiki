@@ -1,4 +1,8 @@
 # Rest api
+
+The rest api runs with `node.js` specifically express and uses `postgres` as its database, it however uses some python scripts used to add data to the database.  
+The rationale to use node.js was its ease of implementation and its highly available documentation.  
+The python module `django-rest-framework` was also considered, we however decided against it because of the simple fact that it isn't used much compared to express and therefore documentation and stackoverflow help was inferior compared to express.
 ## Table of Contents
 [DB Models](https://github.com/flruee/AdvancedSoftwareProject/wiki/Rest-API#DB%20Models)  
 [Operators](https://github.com/flruee/AdvancedSoftwareProject/wiki/Rest-API#Operators)  
@@ -235,7 +239,7 @@ DB_PORT= //the port the db listens to (default: 5432)
 * Do everything as listed in the node section until create .env file.
 - change your .env file to the following:  
 ```  
-PORT = 8888  
+PORT = 8888 // you can also use another port, but remember to expose it to the FairBNB container if you use docker  
 DB_HOST = rest_api_postgres_1  
 DB_USER = postgres  
 DB_PASSWORD = aseisgreat  
