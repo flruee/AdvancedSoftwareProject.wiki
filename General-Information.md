@@ -8,7 +8,8 @@ This page contains General informations about the project, e.g. how we did conta
 [Containerisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Containerisation)  
 [Continuous Integration](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Continuous-Integration)  
 [Git Process](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Git-Process)  
-[Project Organisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Project-Organisation)
+[Project Organisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Project-Organisation)  
+[Documentation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Documentation)  
 ## FairBnB
 
 ### What is FairBnB
@@ -113,3 +114,7 @@ Screenshots of corresponding Gantt chart
 ![kanban1](https://user-images.githubusercontent.com/55541119/120100306-67e41280-c140-11eb-9f08-52fc71acd78a.jpeg)
 ![kanban2](https://user-images.githubusercontent.com/55541119/120100308-687ca900-c140-11eb-9e52-3ac75c1e1b11.jpeg)
 ![kanban3](https://user-images.githubusercontent.com/55541119/120100310-687ca900-c140-11eb-9440-a1c6934240e2.jpeg)
+
+## Documentation
+We used `sphinx` for the documentation of the FairBNB app. We wanted to setup all on a seperate readthedocs page. However since readthedocs tries to build the application and can't (because of X-server issues), we used sphinx to create markdown files,copy pasted and linked them in the wiki.  
+The rest-api and restAPIConnection was documented by hand.  
