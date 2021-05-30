@@ -16,8 +16,8 @@ Kivy is a multi-platform GUI opensource library designed for python. It is desig
 
 ### Docker (UNIX only)
 * build the application with `docker build -t FairBNB`
-* run the application with `sudo docker run -it --expose PORT -e DISPLAY=$DISPLAY --user 1000 --network="host" FairBNB`, where `PORT` is the port 
-where the REST API runs (if the rest api runs on another computer omit it).
+* run the application with `sudo docker run -it --expose PORT -e DISPLAY=$DISPLAY --user 1000 --network="host" FairBNB`, where `PORT` is the port where the REST API runs (if the rest api runs on another computer omit it).  
+Note: The rest api has to run or else the frontend will throw an error.
  
 
 # frontend package
