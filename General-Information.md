@@ -73,22 +73,22 @@ We commit total --- times and merged changes at least a daily basis.
 We conducted weekly zoom meetings to discuss the current and future tasks and help each other out. In order to discuss minor tasks we used a WhatsApp group chat. Lastly, Trello was used to display our kanban board. The kanban board was divided into six columns: Backlog, Design, To Do, Doing Code Review and Done.    
     
 We split up the time available to us into five sprints:
-* `sprint 0 (08.Mar-28.Mar)` = Design the project    
+* `sprint 0 (08.Mar-28.Mar)` * Design the project *    
 Choose datasets, Design the prototype, Writing a proposal and Setup Gitlab & CI pipeline
-* `sprint 1 (28.Mar-9.Apr)` = Setup Dataset and API   
+* `sprint 1 (28.Mar-9.Apr)` * Setup Dataset and API *   
 Plan: save the user data to json file locally, setup the API   
 Test: SonarCloud for API 
 Deploy: Dockerize API     
-* `sprint 2 (10.Apr-1.May)` = Building filters and mapview  & Setup test automation     
+* `sprint 2 (10.Apr-1.May)` * Building filters and mapview  & Setup test automation *         
 Plan: Building frontend and backend of home and map page   
 Build: Search form, search filters and cluster markers       
 Test:         
-* `sprint 3 (2.May-15.May)` = Building search form/compare screen   
+* `sprint 3 (2.May-15.May)` * Building search form/compare screen *      
 Plan: Building frontend and backend of home and wish list page  
 build: search filters, bookmark
 Test:    
 Deploy: Dockerize frontend   
-* `sprint 4 (16.May-30.May)` = Final bug fix & Distribution .       
+* `sprint 4 (16.May-30.May)` * Final bug fix & Distribution *          
 Plan: finalize the app and deploy   
 Build:     
 Test: general final test    
