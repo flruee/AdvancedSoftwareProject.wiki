@@ -70,8 +70,8 @@ We used temporay branches to implement bigger features, e.g. the first implement
   
 Please refer to the git-history.txt (root directory) to see the git branching graph
     
-We commit total --- times and merged changes at least a daily basis.     
-<img width="567" alt="pull_request" src="https://user-images.githubusercontent.com/40763359/120106902-21ea7700-c15f-11eb-989e-939921cba21f.png">     
+We commit total over 300 times for each branch and merged changes at least a daily basis.     
+<img width="800" alt="pull_request" src="https://user-images.githubusercontent.com/40763359/120106902-21ea7700-c15f-11eb-989e-939921cba21f.png">     
     
 
 
