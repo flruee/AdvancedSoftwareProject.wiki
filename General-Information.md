@@ -6,7 +6,7 @@ This page contains General informations about the project, e.g. how we did conta
 ## Table of Contents
 [FairBNB](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#FairBNB)  
 [Containerisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Containerisation)  
-[Continuous Integration](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Continuous-Integration)  
+[Testing & Continuous Integration](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Testing-&-Continuous-Integration)  
 [Git Process](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Git-Process)  
 [Project Organisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Project-Organisation)  
 [Documentation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Documentation)  
@@ -38,8 +38,11 @@ The REST API contains two Dockerfiles, one in "rest_api/" for the api and one in
 The implementation for the FairBNB containerisation proved difficult because of OS specific X-Server forwarding. While it works with linux (and probably macOS), we couldn't find an user friendly way for Windows and therefore omitted it for this OS.  
 For linux the command to run the container is `sudo docker run -it --expose PORT -e DISPLAY=$DISPLAY --user 1000 --network="host"`, where PORT is the port the REST API is running (only if it runs on the same computer). 
 
-## Continuous Integration
+## Testing & Continuous Integration
+### Testing
+For the rest api unittests were written which were automatically executed on the Travis CI servers. On the rest api connection side we perform integration tests. On the frontend we performed code reviews after developing each feature.
 
+### Continuous Integration
 The tool we used to ensure our continuous integration pipeline was Travis CI. Furthermore, we used sonarcloud to display our code quality.
 We chose Travis CI because it was quick and easy to integrate with our git repository on github.com. It allowed for immediate feedback after building by signalling on github whether or not the build was successful or not. 
 When a new commit was made it automatically triggered a new build. 
