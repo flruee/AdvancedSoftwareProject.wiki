@@ -64,7 +64,7 @@ As soon as the feature was completed on the featurebranch, we pulled the remote 
 
 
 ## Project Organisation
-We conducted weekly zoom meetings to discuss the current and future tasks and help eachother out. Trello was used to display our kanban board
+We conducted weekly zoom meetings to discuss the current and future tasks and help eachother out. In order to discuss minor tasks we used a WhatsApp group chat. Lastly, Trello was used to display our kanban board. The kanban board was divided into six columns: Backlog, Design, To Do, Doing Code Review and Done. We split up the time available to us into four sprints: sprint1 = setup, sprint2 = setup of filters, mapview, sprint3 = questionnaire/compare screen, sprint4 = Distribution, Testing & Documentation. The individual tasks were marked with a label corresponding to each sprint. Additionally, there is a fith label: code review, which we added throughout the project. Feedback was delivered via WhatsApp.
 
 Screenshot of our Kanban Board on Trello
 ![image1](https://user-images.githubusercontent.com/55541119/120083329-3f203680-c0c8-11eb-838c-c7ee4a6e1735.PNG)
