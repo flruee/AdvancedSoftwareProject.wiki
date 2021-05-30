@@ -46,11 +46,10 @@ When a new commit was made it automatically triggered a new build.
 ### The build process on Travis CI
 We defined the build process in the .travis.yml file. It consists of the following stages:
 
-- 
+- Build rest api docker image: builds a docker image for the database and the rest api, then pushes those to [dockerhub](https://hub.docker.com/repository/docker/moerfi/fairbnb)
+- Build FairBNB docker image: builds a docker image for the frontend application and pushes it to [dockerhub](https://hub.docker.com/repository/docker/moerfi/fairbnb)
+- test: builds a dummy database, then executes tests for the rest api and the frontend application. Finally the whole code is analized by [sonarcloud](https://sonarcloud.io/dashboard?id=flruee_AdvancedSoftwareProject).
 
-### sonarcloud
-
-- 
 ## Git Process
 
 All source files were committed to a git repository and we split up git into two main branches
