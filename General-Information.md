@@ -64,7 +64,12 @@ As soon as the feature was completed on the featurebranch, we pulled the remote 
 
 
 ## Project Organisation
-We used Trello, Whatsapp and Zoom calls to organise & discuss the tasks. 
+We conducted weekly zoom meetings to discuss the current and future tasks and help eachother out. Trello was used to display our kanban board
 
 Screenshot of our Kanban Board on Trello
 ![image1](https://user-images.githubusercontent.com/55541119/120083329-3f203680-c0c8-11eb-838c-c7ee4a6e1735.PNG)
+
+Screenshots of corresponding Gantt chart
+![kanban1](https://user-images.githubusercontent.com/55541119/120100306-67e41280-c140-11eb-9f08-52fc71acd78a.jpeg)
+![kanban2](https://user-images.githubusercontent.com/55541119/120100308-687ca900-c140-11eb-9e52-3ac75c1e1b11.jpeg)
+![kanban3](https://user-images.githubusercontent.com/55541119/120100310-687ca900-c140-11eb-9440-a1c6934240e2.jpeg)
