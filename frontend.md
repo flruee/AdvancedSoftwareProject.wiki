@@ -159,7 +159,7 @@ Inherits from the kivy_garden.mapview Mapview module. It initiates the mapview o
 Markup for customising the mapview to our desires. We changed the default to comply with our needs.
 
 #### _clustered_marker_layer.py_
-flo
+Override to define sourcefiles.
 
 #### _customCluster.py_
 We defined our own image source for clusters since the default image was missing.
