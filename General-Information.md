@@ -64,7 +64,10 @@ This is where our production code is running. A stable version of the current fe
 This is the branch for pre-production code. From this branch every member of the team created their own local branches for individual features.
 As soon as the feature was completed on the featurebranch, we pulled the remote Development into the local Development branch and resolved any merge conflicts that would arise. We performed local tests before finally pushing to the remote Development branch.
 
-Please refer to the git-history.txt to see the git branching graph
+### Other Branches
+We used temporay branches to implement bigger features, e.g. the first implementation of the rest api. For minor fixes/changes we didn't bother to branch.  
+  
+Please refer to the git-history.txt (root directory) to see the git branching graph
     
 We commit total --- times and merged changes at least a daily basis.     
 <img width="567" alt="pull_request" src="https://user-images.githubusercontent.com/40763359/120106902-21ea7700-c15f-11eb-989e-939921cba21f.png">     
