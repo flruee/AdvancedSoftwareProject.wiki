@@ -8,7 +8,7 @@ This page contains General informations about the project, e.g. how we did conta
 [Containerisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Containerisation)  
 [Continuous Integration](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Continuous-Integration)  
 [Git Process](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Git-Process)  
-[Project Architecture](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Project-Organisation)
+[Project Organisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Project-Organisation)
 ## FairBnB
 
 ### What is FairBnB
