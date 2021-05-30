@@ -43,9 +43,9 @@ For linux the command to run the container is `sudo docker run -it --expose PORT
 For the rest api unittests were written which were automatically executed on the Travis CI servers. On the rest api connection side we perform integration tests. On the frontend we performed code reviews after developing each feature.
 
 ### Continuous Integration
-The tool we used to ensure our continuous integration pipeline was Travis CI. Furthermore, we used sonarcloud to display our code quality.
-We chose Travis CI because it was quick and easy to integrate with our git repository on github.com. It allowed for immediate feedback after building by signalling on github whether or not the build was successful or not. 
+The tool we used to ensure our continuous integration pipeline was Travis CI. Furthermore, we used sonarcloud to display our code quality. Sonarcloud enabled us to fix potential bugs and code smells introduced into the codebase. We chose Sonarcloud because integration with Travis CI and consequently github was trivial. We chose Travis CI because it was quick and easy to integrate with our git repository on github.com. It allowed for immediate feedback after building by signalling on github whether or not the build was successful or not. 
 When a new commit was made it automatically triggered a new build. 
+Towards the end of our project we ran out of free tokens on Travis CI. Therefore, we decided to fork the project and use a secondary Travis CI account to continue our CI pipeline.
 
 ### The build process on Travis CI
 We defined the build process in the .travis.yml file. It consists of the following stages:
