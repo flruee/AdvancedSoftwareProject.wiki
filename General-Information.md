@@ -65,10 +65,12 @@ This is where our production code is running. A stable version of the current fe
 This is the branch for pre-production code. From this branch every member of the team created their own local branches for individual features.
 As soon as the feature was completed on the featurebranch, we pulled the remote Development into the local Development branch. Next we merged the development branch into the featurebranch and resolved any merge conflicts that would arise. Finally, after successful local testing it got merged into the local development branch, the feature branch got deleted and the development branch got pushed to the remote development branch. 
 
+Please refer to the git-history.txt to see the git branching graph
     
 We commit total --- times and merged changes at least a daily basis.     
 <img width="567" alt="pull_request" src="https://user-images.githubusercontent.com/40763359/120106902-21ea7700-c15f-11eb-989e-939921cba21f.png">     
     
+
 
 
 
