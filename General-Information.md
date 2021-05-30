@@ -50,7 +50,7 @@ We defined the build process in the .travis.yml file. It consists of the followi
 - 
 ## Git Process
 
-We split up git into two main branches
+All source files were committed to a git repository and we split up git into two main branches
 
 * Main
 * Development
@@ -62,9 +62,14 @@ This is where our production code is running. A stable version of the current fe
 This is the branch for pre-production code. From this branch every member of the team created their own local branches for individual features.
 As soon as the feature was completed on the featurebranch, we pulled the remote Development into the local Development branch. Next we merged the development branch into the featurebranch and resolved any merge conflicts that would arise. Finally, after successful local testing it got merged into the local development branch, the feature branch got deleted and the development branch got pushed to the remote development branch. 
 
+    
+We commit total times and merged changes at least a daily basis.     
+
+
 
 ## Project Organisation
-We conducted weekly zoom meetings to discuss the current and future tasks and help eachother out. In order to discuss minor tasks we used a WhatsApp group chat. Lastly, Trello was used to display our kanban board. The kanban board was divided into six columns: Backlog, Design, To Do, Doing Code Review and Done.    
+We conducted weekly zoom meetings to discuss the current and future tasks and help each other out. In order to discuss minor tasks we used a WhatsApp group chat. Lastly, Trello was used to display our kanban board. The kanban board was divided into six columns: Backlog, Design, To Do, Doing Code Review and Done.    
+    
 We split up the time available to us into five sprints:
 * `sprint 0 (08.Mar-28.Mar)` = Design the project    
 Choose datasets, Design the prototype, Writing a proposal and Setup Gitlab & CI pipeline
@@ -87,6 +92,8 @@ Build:
 Test: general final test    
 Deploy: Dockerize
 Release:         
+
+    
 The individual tasks were marked with a label corresponding to each sprint.    
 Additionally, there is a fifth label: `code review` and `documentation`, which we added throughout the project. Feedback was delivered via WhatsApp.    
     
