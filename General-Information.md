@@ -6,7 +6,7 @@ This page contains General informations about the project, e.g. how we did conta
 ## Table of Contents
 [FairBNB](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#FairBNB)  
 [Containerisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Containerisation)  
-[Testing & Continuous Integration](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Testing-&-Continuous-Integration)  
+[Testing and Continuous Integration](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Testing-and-Continuous-Integration)  
 [Git Process](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Git-Process)  
 [Project Organisation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Project-Organisation)  
 [Documentation](https://github.com/flruee/AdvancedSoftwareProject/wiki/General-Information#Documentation)  
@@ -38,7 +38,7 @@ The REST API contains two Dockerfiles, one in "rest_api/" for the api and one in
 The implementation for the FairBNB containerisation proved difficult because of OS specific X-Server forwarding. While it works with linux (and probably macOS), we couldn't find an user friendly way for Windows and therefore omitted it for this OS.  
 For linux the command to run the container is `sudo docker run -it --expose PORT -e DISPLAY=$DISPLAY --user 1000 --network="host"`, where PORT is the port the REST API is running (only if it runs on the same computer). 
 
-## Testing & Continuous Integration
+## Testing and Continuous Integration
 ### Testing
 For the rest api unittests were written which were automatically executed on the Travis CI servers. On the rest api connection side we perform integration tests. On the frontend we performed code reviews after developing each feature.
 
