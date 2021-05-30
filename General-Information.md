@@ -13,6 +13,7 @@ This page contains General informations about the project, e.g. how we did conta
 
 ### What is FairBnB
 
+### idea and motivation
 FairBnB is a university project created by Songyi Han, Ben Murphy & Florian Rüegsegger. 
 The aim was to produce an application which processes and visualises a dataset. Furthermore, the task was to apply software engineering processes presented in the lecture. 
 We had a selection of seven datasets of which we chose the airbnb data (New york) from kaggle.  We felt like it was the most interesting and all the members in the team had some sort of connection with it. We searched for more data to increase our possibilities to provide microservices. We stumbled upon many sites, where local residents of NY are complaining about not being able to afford any apartment in their own city due to high prices. One of the reasons they mention is airbnb. Investors acquire homes and end up listing them on airbnb since tourists are willing to pay a higher rent. This is where our first idea and ultimately the name of the project originates.
@@ -23,7 +24,9 @@ Finally, the wishlist is displayed in a last screen where tags are being attache
 
 So in short:
 FairBnB is an AirBnB extension which focuses on returning results catered to the user by applying filters describing the guest rather than the listing. Additionally, if the guest feels inclined to support local residents by not staying at what is essentially a hotel service he can choose to apply the fair filter.
- 
+
+### Design of the application
+Our application is structured by four microservices - RestAPI, form, map and compare. 
 
 ## Containerisation
 
