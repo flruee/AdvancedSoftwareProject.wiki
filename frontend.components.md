@@ -5,11 +5,6 @@
 
 
 
-* [frontend.components.filtering package](https://github.com/flruee/AdvancedSoftwareProject/wiki/frontend.components.filtering)
-
-
-
-
 
 * [frontend.components.form package](https://github.com/flruee/AdvancedSoftwareProject/wiki/frontend.components.form)
 
