@@ -26,9 +26,6 @@ Finally, the wishlist is displayed in a last screen where tags are being attache
 So in short:
 FairBnB is an AirBnB extension which focuses on returning results catered to the user by applying filters describing the guest rather than the listing. Additionally, if the guest feels inclined to support local residents by not staying at what is essentially a hotel service he can choose to apply the fair filter.
 
-* ### Design of the application
-Our application is structured by four microservices - RestAPI, form, map and compare. 
-
 ## Containerisation
 
 ### REST API
